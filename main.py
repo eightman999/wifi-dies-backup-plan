@@ -1,7 +1,7 @@
 import os
 from pathlib import Path
 
-TEXT = "When the Wi-Fi dies I light a candle, gather the family in one room, and we take turns describing memes we half remember until someone cries laughing."
+TEXT = "When the Wi-Fi dies, we light candles, sit in a circle, and take turns describing memes from memory like grandparents retelling the war."
 
 
 def main() -> None:
